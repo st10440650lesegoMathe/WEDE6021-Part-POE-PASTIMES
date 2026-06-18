@@ -1,5 +1,13 @@
 WEDE6021-Part-POE-PASTIMES
 - 
+
+Name & Surname 
+-
+
+Lesego Mathe ST10440650
+Thapelo Khoza ST10442543
+
+
 Overview
 -
 Platform for South African streetwear. It includes both a customer storefront and an admin dashboard to manage inventory, orders, and users.
